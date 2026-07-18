@@ -1,0 +1,17 @@
+
+Date: 2026-07-18
+
+# Software
+- Keysight ADS
+- CST/AWR Cadence - Student license only windows applicable
+# System Design:
+Block components by order from Analog feed to digital Output
+## LNA
+Low-Noise-Amplifier to boost low signal strength and apply a low noise in noise chain
+1. Self designed: indvidual design features, no datasheet, testing needs to be done by hand, working condition not ensured
+2. Component: cost effiecent, tested, datasheet 
+
+
+
+Noise Figure:
+- LNA als Beginn da nach Friis Formel erste Komponente am meisten Einfluss (https://de.wikipedia.org/wiki/Friis-Formel)
