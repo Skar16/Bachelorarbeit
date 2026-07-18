@@ -2,8 +2,9 @@
 Date: 2026-07-18
 
 # Software
-- Keysight ADS
+- Keysight ADS - student license
 - CST/AWR Cadence - Student license only windows applicable
+- Qucs oder QucsStudio - freeware https://www.youtube.com/watch?v=drwGvATLNaw
 # System Design:
 Block components by order from Analog feed to digital Output
 ## LNA
