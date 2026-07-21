@@ -205,7 +205,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -222,15 +222,18 @@
       "bases:Create new base": false,
       "obsidian-git:Open Git source control": false,
       "table-editor-obsidian:Advanced Tables Toolbar": false,
-      "templater-obsidian:Templater": false
+      "templater-obsidian:Templater": false,
+      "obsidian-excalidraw-plugin:New drawing": false
     }
   },
   "active": "13a4c6de33f69ee4",
   "lastOpenFiles": [
     "Literatur/Sources.md",
-    "Notes/Things to be needed.md",
-    "README.md",
     "init.md",
+    "Excalidraw/init 2026-07-19 11.50.52.excalidraw.md",
+    "Excalidraw",
+    "README.md",
+    "Notes/Things to be needed.md",
     "Notes",
     "Resumee",
     "Literatur"

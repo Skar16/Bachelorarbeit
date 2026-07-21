@@ -11,7 +11,7 @@ Block components by order from Analog feed to digital Output
 Low-Noise-Amplifier to boost low signal strength and apply a low noise in noise chain
 1. Self designed: indvidual design features, no datasheet, testing needs to be done by hand, working condition not ensured
 2. Component: cost effiecent, tested, datasheet 
-
+https://www.mouser.de/datasheet/3/1014/1/MAX2659.pdf
 
 
 Noise Figure:
