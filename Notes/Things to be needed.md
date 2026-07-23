@@ -16,3 +16,5 @@ https://www.mouser.de/datasheet/3/1014/1/MAX2659.pdf
 
 Noise Figure:
 - LNA als Beginn da nach Friis Formel erste Komponente am meisten Einfluss (https://de.wikipedia.org/wiki/Friis-Formel)
+
+https://oshwlab.com/article/2026-easyeda-spark-program-rules
