@@ -1,4 +1,4 @@
-Date: 2026-07-18
+rawDate: 2026-07-18
 
 # Radio telescope
 Bachelorthesis The Design and Construction of a Hydrogen Line Radio Telescope
