@@ -33,3 +33,5 @@ Breitband Antenne + Spektrumanalyser von Herrmann - Frequenzbereich vermessen na
 4-5 Zeilen Exposee - Aufgaben definition
 Mail Freitag
 
+ADC - meist eingangsfilter ACHTUNG
+in Basisband schieben, oder undersampeln aber dann eingangsfilter des ADC beachten
