@@ -7,12 +7,18 @@ Preselect Filter
 - self designed hairpin or interdigital filter
 
 Mixer
+	- ADL5350 mischen auf 869 MHz, SAW Filter dran
 	- SAW auf 2MHZ auf irgendeiner Frequenz
-	- LT5560 activ mixer +2,6db gain, 22€, glaube nicht bis basisband
-	- LT5522
+	- GAIN 
+	- 2. Mixerstufe
+	-
+	-
+	- # LTC5567 alternativfe 10€
+	
 
 PLL+VCO
 	- ADI Synth
+	- ADF4153
 	- 
 Gain-Block
 	- MAR-6SM+ DC-2GHZ, NF 2,3db, 21db
@@ -27,7 +33,8 @@ Gain-Block
 SAW Filter 
 	- TT TA0289 159MHz f_c, BW=8MHz, 3€
 	- TST TB0691A - 1.3 MHz aber 13€
-	- SF2137D RFMI 868 MHz ISM Band
+	- **muRata SF2137E-2 2MHZ ISM Band**
+	- **TST TA1404A 869 MHZ ISM - 2MHZ bw, tastsächlich 3db bw = 10MHZ**
 	- TST TA2313 - SAW für 1390-1430MHz direkt vor Mixer, dann mischen nochmal schmaler filtern
 	- **TST TA1654A - band 1420-1460mhz, 5db,  3€** 
 
