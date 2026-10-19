@@ -7,6 +7,7 @@ Preselect Filter
 - self designed hairpin or interdigital filter
 
 Mixer
+	- SAW auf 2MHZ auf irgendeiner Frequenz
 	- LT5560 activ mixer +2,6db gain, 22€, glaube nicht bis basisband
 	- LT5522
 
