@@ -24,6 +24,7 @@ Gain-Block
 	- MAR-6SM+ DC-2GHZ, NF 2,3db, 21db
 	- GALI-74+ 0-1GHz, 25db(0.1Ghz)
 	- **MAX2611 - prefferably 0-1GHz, 20db, nf 3.5db, 1.23€**
+	- **Qorvo SGL0622Z 28db gain**
 
 
 

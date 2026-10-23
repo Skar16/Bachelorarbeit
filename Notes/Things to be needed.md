@@ -1,6 +1,15 @@
 
 Date: 2026-07-18
 
+# Calculations
+Input signal target strenght: -100db,
+NF: around 1.5db
+Gainfactor: ADC level of 0dbm
+
+
+
+
+
 # Software
 - Keysight ADS - student license
 - CST/AWR Cadence - Student license only windows applicable
