@@ -3,6 +3,8 @@ preselect LNA - smaller bandwidth - prefilter applicable
 LNA
 - **Qorvo TQP3M9036 - https://www.lcsc.com/product-detail/C920261.html?s_z=n_q_TQP3M9036**
 - AD HMC618A https://www.analog.com/en/products/hmc618a.html - Bestellung über Mouser, nicht direkt lötbar, besseres matching, keine S-Parameter tabelle aber als file auf ADI Website, ADISim Compatibel
+- MINI Circuit PMA2-162+
+- Infineon BGA824N6
 Preselect Filter
 - self designed hairpin or interdigital filter
 
