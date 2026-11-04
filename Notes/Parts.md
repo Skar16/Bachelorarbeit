@@ -2,6 +2,12 @@ preselect LNA - smaller bandwidth - prefilter applicable
 
 LNA
 - **Qorvo TQP3M9036 - https://www.lcsc.com/product-detail/C920261.html?s_z=n_q_TQP3M9036**
+  
+  Sunltech SCW1005C68NJST(68nH) - https://www.lcsc.com/product-detail/C330875.html?s_z=s_c_Fixed%2520Inductors
+- muRata GCM1555C1H101FA16D(100pf) - https://www.lcsc.com/product-detail/C2941926.html
+- Venkel C0402X5R6R3-105JNP(1uF) - https://www.lcsc.com/product-detail/C3892343.html
+  
+  
 - AD HMC618A https://www.analog.com/en/products/hmc618a.html - Bestellung über Mouser, nicht direkt lötbar, besseres matching, keine S-Parameter tabelle aber als file auf ADI Website, ADISim Compatibel
 Preselect Filter
 - self designed hairpin or interdigital filter
