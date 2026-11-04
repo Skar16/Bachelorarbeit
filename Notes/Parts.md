@@ -7,6 +7,7 @@ LNA
 - muRata GCM1555C1H101FA16D(100pf) - https://www.lcsc.com/product-detail/C2941926.html
 - Venkel C0402X5R6R3-105JNP(1uF) - https://www.lcsc.com/product-detail/C3892343.html
   
+- TE Connectivity 5-1814832-2 (SMA) - https://www.lcsc.com/product-detail/C482015.html?s_z=s_q_t_SMA
   
 - AD HMC618A https://www.analog.com/en/products/hmc618a.html - Bestellung über Mouser, nicht direkt lötbar, besseres matching, keine S-Parameter tabelle aber als file auf ADI Website, ADISim Compatibel
 - MINI Circuit PMA2-162+
