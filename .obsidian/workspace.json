@@ -286,6 +286,10 @@
   },
   "active": "2d01a6088019f7ae",
   "lastOpenFiles": [
+    "parts/LNA/infineon-bga824n6-eval-board-s-parameters-simulationmodels-en.zip",
+    "parts/LNA/infineon-bga824n6-datasheet-en.pdf",
+    "conflict-files-obsidian-git.md",
+    "Notes/Parts.md",
     "parts/LNA/TQP3M9036-x-parameters.xnp",
     "parts/LNA/TQP3M9036-x-parameters(2).xnp",
     "parts/LNA/TQP3M9036-s-parameters.zip",
@@ -296,7 +300,6 @@
     "TODO.md",
     "Excalidraw/Drawing 2026-10-15 10.10.07.excalidraw.md",
     "Notes/PCB-Design.md",
-    "Notes/Parts.md",
     "attributes/4AllGood.png",
     "attributes/s21Setup.png",
     "attributes/AllGood.svg",
@@ -308,15 +311,12 @@
     "attributes/4AllGood.svg",
     "attributes",
     "Clippings/IEEE Xplore Full-Text PDF.md",
-    "Clippings",
     "Notes/Things to be needed.md",
     "init.md",
     "Literatur/Sources.md",
     "ROADMAP.md",
     "README.md",
     "Notes/Simulation.md",
-    "Excalidraw/init 2026-07-19 11.50.52.excalidraw.md",
-    "Excalidraw",
-    "Notes"
+    "Excalidraw/init 2026-07-19 11.50.52.excalidraw.md"
   ]
 }

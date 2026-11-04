@@ -1,0 +1,1724 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1009
+  9
+$INSUNITS
+  70
+4
+  9
+$EXTMIN
+  10
+-71.7204
+  20
+-4.0835
+  9
+$EXTMAX
+  10
+8.6033
+  20
+26.1459
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+LTYPE
+  70
+1
+  0
+LTYPE
+  2
+CONTINUOUS
+  70
+64
+  3
+Solid line
+  72
+65
+  73
+0
+  40
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LAYER
+  70
+1
+  0
+LAYER
+  2
+Copper
+  70
+0
+  62
+136
+  6
+CONTINUOUS
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-60.2494
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-60.2494
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-63.1171
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-63.1171
+  20
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-51.6462
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-51.6462
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-54.5139
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-54.5139
+  20
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-47.539
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-47.539
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-50.4067
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-50.4067
+  20
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-38.9358
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-38.9358
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-41.8035
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-41.8035
+  20
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-34.4263
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-34.4263
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-37.294
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-37.294
+  20
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-25.8231
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-25.8231
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-28.6908
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-28.6908
+  20
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-21.3136
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-21.3136
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-24.1813
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-24.1813
+  20
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-12.7104
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-12.7104
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-15.5781
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-15.5781
+  20
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-8.6032
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-8.6032
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-11.4709
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-11.4709
+  20
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+0
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+0
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-2.8677
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-2.8677
+  20
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-60.2494
+  20
+-1.2158
+  0
+VERTEX
+  8
+Copper
+  10
+-60.2494
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-63.1171
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-63.1171
+  20
+-1.2158
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-51.6462
+  20
+-1.2158
+  0
+VERTEX
+  8
+Copper
+  10
+-51.6462
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-54.5139
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-54.5139
+  20
+-1.2158
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-47.539
+  20
+-1.2158
+  0
+VERTEX
+  8
+Copper
+  10
+-47.539
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-50.4067
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-50.4067
+  20
+-1.2158
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-38.9358
+  20
+-1.2158
+  0
+VERTEX
+  8
+Copper
+  10
+-38.9358
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-41.8035
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-41.8035
+  20
+-1.2158
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-34.4263
+  20
+-1.2158
+  0
+VERTEX
+  8
+Copper
+  10
+-34.4263
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-37.294
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-37.294
+  20
+-1.2158
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-25.8231
+  20
+-1.2158
+  0
+VERTEX
+  8
+Copper
+  10
+-25.8231
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-28.6908
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-28.6908
+  20
+-1.2158
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-21.3136
+  20
+-1.2158
+  0
+VERTEX
+  8
+Copper
+  10
+-21.3136
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-24.1813
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-24.1813
+  20
+-1.2158
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-12.7104
+  20
+-1.2158
+  0
+VERTEX
+  8
+Copper
+  10
+-12.7104
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-15.5781
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-15.5781
+  20
+-1.2158
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-8.6032
+  20
+-1.2158
+  0
+VERTEX
+  8
+Copper
+  10
+-8.6032
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-11.4709
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-11.4709
+  20
+-1.2158
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+0
+  20
+-1.2158
+  0
+VERTEX
+  8
+Copper
+  10
+0
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-2.8677
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-2.8677
+  20
+-1.2158
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-51.6462
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-51.6462
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-54.5139
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-54.5139
+  20
+-0.2867
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-47.539
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-47.539
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-50.4067
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-50.4067
+  20
+-0.2867
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-38.9358
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-38.9358
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-41.8035
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-41.8035
+  20
+-0.2867
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-34.4263
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-34.4263
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-37.294
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-37.294
+  20
+-0.2867
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-25.8231
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-25.8231
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-28.6908
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-28.6908
+  20
+-0.2867
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-21.3136
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-21.3136
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-24.1813
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-24.1813
+  20
+-0.2867
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-12.7104
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-12.7104
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-15.5781
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-15.5781
+  20
+-0.2867
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-8.6032
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-8.6032
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-11.4709
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-11.4709
+  20
+-0.2867
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-63.1171
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-60.2494
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+-60.2494
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-63.1171
+  20
+-0.2867
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+0
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-2.8677
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-2.8677
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+0
+  20
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-71.7204
+  20
+-1.5772
+  0
+VERTEX
+  8
+Copper
+  10
+-63.9774
+  20
+-1.5772
+  0
+VERTEX
+  8
+Copper
+  10
+-63.9774
+  20
+1.2905
+  0
+VERTEX
+  8
+Copper
+  10
+-71.7204
+  20
+1.2905
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-63.9774
+  20
+1.2905
+  0
+VERTEX
+  8
+Copper
+  10
+-63.9774
+  20
+-1.5772
+  0
+VERTEX
+  8
+Copper
+  10
+-63.1171
+  20
+-0.2867
+  0
+VERTEX
+  8
+Copper
+  10
+-63.1171
+  20
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+0.8603
+  20
+-1.5772
+  0
+VERTEX
+  8
+Copper
+  10
+8.6033
+  20
+-1.5772
+  0
+VERTEX
+  8
+Copper
+  10
+8.6033
+  20
+1.2905
+  0
+VERTEX
+  8
+Copper
+  10
+0.8603
+  20
+1.2905
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+0.8603
+  20
+-1.5772
+  0
+VERTEX
+  8
+Copper
+  10
+0.8603
+  20
+1.2905
+  0
+VERTEX
+  8
+Copper
+  10
+0
+  20
+0
+  0
+VERTEX
+  8
+Copper
+  10
+0
+  20
+-0.2867
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-51.6462
+  20
+-1.2158
+  0
+VERTEX
+  8
+Copper
+  10
+-63.1171
+  20
+-1.2158
+  0
+VERTEX
+  8
+Copper
+  10
+-60.2494
+  20
+-4.0835
+  0
+VERTEX
+  8
+Copper
+  10
+-54.5139
+  20
+-4.0835
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-50.4067
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-38.9358
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-41.8035
+  20
+26.1459
+  0
+VERTEX
+  8
+Copper
+  10
+-47.539
+  20
+26.1459
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-25.8231
+  20
+-1.2158
+  0
+VERTEX
+  8
+Copper
+  10
+-37.294
+  20
+-1.2158
+  0
+VERTEX
+  8
+Copper
+  10
+-34.4263
+  20
+-4.0835
+  0
+VERTEX
+  8
+Copper
+  10
+-28.6908
+  20
+-4.0835
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+-24.1813
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-12.7104
+  20
+23.2782
+  0
+VERTEX
+  8
+Copper
+  10
+-15.5781
+  20
+26.1459
+  0
+VERTEX
+  8
+Copper
+  10
+-21.3136
+  20
+26.1459
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Copper
+  70
+1
+  66
+1
+  0
+VERTEX
+  8
+Copper
+  10
+0
+  20
+-1.2158
+  0
+VERTEX
+  8
+Copper
+  10
+-11.4709
+  20
+-1.2158
+  0
+VERTEX
+  8
+Copper
+  10
+-8.6032
+  20
+-4.0835
+  0
+VERTEX
+  8
+Copper
+  10
+-2.8677
+  20
+-4.0835
+  0
+SEQEND
+  0
+ENDSEC
+  0
+EOF

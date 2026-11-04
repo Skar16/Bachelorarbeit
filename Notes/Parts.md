@@ -9,6 +9,8 @@ LNA
   
   
 - AD HMC618A https://www.analog.com/en/products/hmc618a.html - Bestellung über Mouser, nicht direkt lötbar, besseres matching, keine S-Parameter tabelle aber als file auf ADI Website, ADISim Compatibel
+- MINI Circuit PMA2-162+
+- Infineon BGA824N6
 Preselect Filter
 - self designed hairpin or interdigital filter
 
